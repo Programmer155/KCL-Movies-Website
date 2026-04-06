@@ -1,0 +1,404 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0 0 0 0px;
+}
+
+.conx {
+    background: rgb(17, 47, 90);
+}
+
+.con1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 200px;
+}
+
+.con2 {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    background-color: #193967;
+    border-radius: 20px;
+    height: 60px;
+    width: 790px;
+}
+
+.div1,
+.div3 {
+    margin-left: 20px;
+}
+
+.div2 ul {
+    display: flex;
+    list-style: none;
+    color: #f1fcff;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.div3 button {
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 20px;
+    width: 130px;
+    height: 45px;
+    font-size: medium;
+    border: none;
+    color: #00005a;
+}
+
+.con3 {
+    background-color: #193967;
+    border-radius: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 130px;
+    height: 55px;
+    color: #8c8fa8;
+}
+
+.con4 {
+    padding: 0 200px;
+    background-color: #112f5a;
+}
+
+.div4 {
+    padding-top: 60px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 61px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.div5 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 60px;
+    font-weight: 600;
+    text-align: center;
+    color: #ffffff;
+}
+
+.div6 {
+    padding-top: 10px;
+    color: #c5ddff;
+    font-weight: 400;
+    font-size: 22px;
+    text-align: center;
+}
+
+.div7 {
+    color: #c5ddff;
+    font-weight: 400;
+    font-size: 22px;
+    text-align: center;
+}
+
+.div8 {
+    text-align: center;
+    padding-top: 40px;
+}
+
+.div8 button {
+    height: 60px;
+    width: 250px;
+    background-color: #12b037;
+    color: #ffffff;
+    font-size: large;
+    font-weight: 400;
+    border-radius: 40px;
+    border: none;
+}
+
+.con5 {
+    padding: 0 130px;
+    background-color: #112f5a;
+}
+
+.con6 {
+    padding: 0 200px;
+    background-color: #112f5a;
+}
+
+.div10 {
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+    padding-top: 80px;
+    color: #ffffff;
+}
+
+.div11 {
+    padding-top: 15px;
+}
+
+.div11,
+.div12 {
+    text-align: center;
+    color: #c5ddf5;
+    font-size: larger;
+}
+
+.con7 {
+    padding: 0 70px;
+    background-color: #112f5a;
+}
+
+.box1 {
+    display: flex;
+    padding-top: 80px;
+    gap: 15px;
+}
+
+.box2 {
+    display: flex;
+    padding-top: 10px;
+    gap: 15px;
+}
+
+.div19,
+.div23,
+.div27,
+.div31,
+.div35,
+.div39 {
+    display: flex;
+    gap: 10px;
+    text-align: center;
+}
+
+.div13,
+.div14,
+.div15,
+.div16,
+.div17,
+.div18 {
+    border: 1px solid rgb(255, 255, 255);
+    height: 150px;
+    padding-top: 35px;
+    padding-right: 10px;
+    padding-left: 20px;
+    width: 500px;
+    border-radius: 10px;
+    background-color: #243d61;
+    color: #dadee5;
+    border: none;
+}
+
+.div22,
+.div26,
+.div30,
+.div34,
+.div38,
+.div42 {
+    padding-top: 15px;
+}
+
+.con8 {
+    padding: 0 200px;
+    background-color: #ffffff;
+}
+
+.div43 {
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+    padding-top: 80px;
+    color: #112f5a;
+}
+
+.div44 {
+    padding-top: 15px;
+    text-align: center;
+    color: #112f5a;
+    font-size: larger;
+}
+
+.con9 {
+    padding: 0 70px;
+    background-color: #ffffff;
+}
+
+.boxx {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding-top: 90px;
+}
+
+.box3,
+.box4,
+.box5 {
+    border: 1px solid rgb(0, 0, 0);
+    background-color: #dddddd;
+    height: 300px;
+    width: 600px;
+    border-radius: 10px;
+    border: none;
+}
+
+.div49 {
+    padding-top: 10px;
+    display: flex;
+    gap: 30px;
+}
+
+.div46,
+.div47,
+.div48 {
+    padding-left: 10px;
+    padding-top: 10px;
+}
+
+.div50,
+.div51 {
+    padding-left: 30px;
+    padding-top: 10px;
+}
+
+.div50 button,
+.div51 button {
+    border-radius: 30px;
+    height: 70px;
+    width: 130px;
+    color: #f1fcff;
+    border: none;
+}
+
+.div50 button {
+    background-color: #828a92;
+}
+
+.div51 button {
+    background-color: #12b037;
+}
+
+.div46 {
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.div47 {
+    color: #8c9bb8;
+}
+
+.div48 {
+    font-size: 35px;
+    font-weight: 800;
+    color: #112f5a;
+}
+
+.con10 {
+    padding: 0 200px;
+    background-color: #112f5a;
+}
+
+.div52 {
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+    padding-top: 80px;
+    color: #ffffff;
+}
+
+.div53 {
+    padding-top: 15px;
+    text-align: center;
+    color: #c5ddff;
+    font-size: larger;
+}
+
+.con11 {
+    padding: 0 70px;
+    background-color: #112f5a;
+}
+
+.boxxx {
+    display: flex;
+    gap: 20px;
+    padding-top: 70px;
+}
+
+.box6 {
+    border: 1px solid rgb(0, 0, 0);
+    background-color: #dddddd;
+    height: 300px;
+    width: 600px;
+    border-radius: 10px;
+    border: none;
+    padding-top: 18px;
+    padding-left: 18px;
+    background-color: #1d3a62;
+}
+
+.div56 {
+    padding-top: 10px;
+    display: flex;
+    gap: 185px;
+    color: #f1fcff;
+}
+
+.div55 {
+    border: 1px solid black;
+    width: 70px;
+    height: 25px;
+    border-radius: 5px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: small;
+    color: #ffffff;
+    background-color: #12b037;
+    border: none;
+}
+
+.accordion {
+    width: 65%;
+    margin: 50px auto;
+}
+
+.accordion-item {
+    background: #1d3a62;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.accordion-header h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.icon {
+    font-size: 24px;
+    transition: transform 0.3s;
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    background-color: #1d3a62;
+}
+
+.accordion-content p {
+    color: #cfd8ff;
+    padding: 0 20px 20px;
+    margin: 0;
+}
+
+.con12 {
+    background-color: #112f5a;
+}
